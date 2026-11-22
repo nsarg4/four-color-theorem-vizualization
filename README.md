@@ -12,3 +12,5 @@ Robust Data Processing: Efficiently handles complex geometries (islands, enclave
 
 **Data Source: GADM 4.1**
 This project utilizes spatial data from GADM (Database of Global Administrative Areas), version 4.1. GADM provides high-resolution maps and spatial data for all countries and their sub-divisions.
+
+To cite: https://doi.org/10.56243/18294898-2026.4-48
